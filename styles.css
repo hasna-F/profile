@@ -1,0 +1,268 @@
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* line-height: 1.6; */
+}
+
+body {
+    background: white;
+    color: #333;
+}
+
+
+
+/* ............navbar................ */
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    /* padding: 10px; */
+    text-align: left;
+    margin-top: 12px;
+
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    /* position: fixed; */
+}
+
+.navbar ul li {
+    margin: 0 15px;
+}
+
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+
+
+}
+
+.nav-right a {
+    margin-left: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.nav-left a:hover {
+    color: #c49c48;
+}
+
+.nav-right a:hover {
+    color: #c49c48;
+}
+
+.icons-above {
+    margin-top: 10px;
+    text-align: right;
+    margin: 0;
+}
+
+
+
+
+/* .................big image............ */
+.featured {
+    position: relative;
+    text-align: center;
+}
+
+.featured img {
+    width: 100%;
+    height: auto;
+    /* object-fit: cover; */
+    /* background-size: cover; */
+    padding: 15px;
+}
+
+                
+.featured-inside {
+    position: absolute;
+    height: 350px;
+    width: 700px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 75px;
+    /* max-width: 900px; */
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.featured-inside h3 {
+    font-weight: 800;
+    padding: 10px;
+}
+
+.featured-inside p {
+    font-family: 'Times New Roman';
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    /* padding: 10px; */
+    /* margin-top: 2px; */
+}
+
+.featured-inside h4 {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+    margin-bottom: 25px;
+}
+.date{
+    color: #c3c319;
+    padding-left: 6px;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: white;
+    text-decoration: none;
+    margin-top: 8px;
+    color: rgb(174, 174, 21);
+    font-weight: bold;
+    border-color: #919090;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #919090;
+}
+
+/* ......................2nd.............. */
+main {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    gap: 20px;
+}
+
+.blog-post {
+    flex: 2;
+}
+
+.post h4 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.post h2 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.post h5 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.dates{
+    color: #c3c319;
+    padding-left: 6px;
+}
+
+.post p {
+    padding: 10px;
+    font-size: 15px;
+    padding: 20px;
+    line-height: 25px;
+    font-weight: 550;
+    /* text-align: center; */
+
+}
+
+.post img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+
+
+/* ................3rd portion......... */
+.sidebar {
+    flex: 1;
+    background: #f4f4f4;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0, 1);
+}
+
+.about-me h3 {
+    text-align: center;
+    color: white;
+    background-color: black;
+    margin-bottom: 20px;
+    /* margin-bottom: 10px; */
+    padding: 14px;
+    border: 1px solid #ddd;
+
+}
+
+.round-img {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+}
+
+.about-me p {
+    padding: 15px;
+    font-size: 15px;
+    line-height: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.signature {
+    text-align: center;
+    margin-left: 90px;
+    margin-bottom: 30px;
+    margin-top: 18px;
+}
+
+
+
+
+.about-me h4 {
+    text-align: center;
+}
+
+.social-me {
+    text-align: center;
+    background-color: black;
+    margin: 5px;
+    color: white;
+    /* font-size: 18px; */
+    border: 1px solid #ddd;
+    padding: 14px;
+}
+
+.social-me a {
+    margin: 0 8px;
+    color: black;
+    text-decoration: none;
+    /* margin-top: 20px; */
+}
+
+.icons-below {
+    text-align: center;
+    margin-top: 30px;
+
+}
+
+.icons-below a {
+    color: black;
+    padding: 15px;
+
+}
